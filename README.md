@@ -25,7 +25,7 @@ A Paper plugin that provides a web server to other plugins.
 
 [1]: https://discord.gg/KTgshSbEUU
 [2]: https://opensource.org/license/bsd-3-clause
-[3]: https://git.9dev.tech/9-Developers/Yggdrasil/actions/workflows/build.yml
-[4]: https://git.9dev.tech/9-Developers/Yggdrasil/actions/workflows/security.yml
+[3]: https://git.9dev.tech/9-Developers/Yggdrasil/actions?workflow=build.yml
+[4]: https://git.9dev.tech/9-Developers/Yggdrasil/actions?workflow=security.yml
 [5]: https://git.9dev.tech/9-Developers/Yggdrasil/releases
 [6]: https://papermc.io/
