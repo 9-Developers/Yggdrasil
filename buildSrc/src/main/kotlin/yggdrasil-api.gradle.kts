@@ -40,7 +40,7 @@ publishing {
                 groupId = project.group as String
                 name = project.name
                 description = project.description
-                url = "https://gitlab.com/9developers/Yggdrasil"
+                url = "https://git.9dev.tech/9-Developers/Yggdrasil"
                 developers {
                     developer {
                         id = "Ixirsii"
@@ -55,9 +55,9 @@ publishing {
                     }
                 }
                 scm {
-                    connection = "scm:git:git@gitlab.com:9developers/Yggdrasil.git"
-                    developerConnection = "scm:git:git@gitlab.com:9developers/Yggdrasil.git"
-                    url = "https://gitlab.com/9developers/Yggdrasil"
+                    connection = "scm:git:https://git.9dev.tech/9-Developers/Yggdrasil.git"
+                    developerConnection = "scm:git:ssh://git@git.9dev.tech/9-Developers/Yggdrasil.git"
+                    url = "https://git.9dev.tech/9-Developers/Yggdrasil"
                 }
             }
         }

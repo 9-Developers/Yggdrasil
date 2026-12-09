@@ -9,7 +9,7 @@ export function Settings(): ReactNode {
         <DiscordIcon />
       </Link>
 
-      <Link to="https://codeberg.org/9-Developers/Yggdrasil" target="_blank">
+      <Link to="https://git.9dev.tech/9-Developers/Yggdrasil" target="_blank">
         <GitLabIcon />
       </Link>
 
