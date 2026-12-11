@@ -25,7 +25,15 @@ export default defineConfig({
   },
   plugins: [
     react(),
-    dts({ bundleTypes: true, tsconfigPath: "./tsconfig.app.json" }),
+    dts({
+      bundleTypes: {
+        // unplugin-dts points API Extractor at the project's `typescript`
+        // package, which is the @typescript/typescript6 shim and has no
+        // lib.*.d.ts files. Use API Extractor's bundled compiler instead.
+        invokeOptions: { typescriptCompilerFolder: undefined },
+      },
+      tsconfigPath: "./tsconfig.app.json",
+    }),
     tailwindcss(),
   ],
   resolve: {
