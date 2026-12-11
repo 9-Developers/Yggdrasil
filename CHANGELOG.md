@@ -18,6 +18,14 @@ and this project adheres to
 
 ### Removed
 
+### Security
+
+- Update better-auth to 1.7.29 and React Router to 8.5.3.
+- Update Jackson to 2.22.4 and 3.2.4, Guava to 33.8.0-jre, and Bouncy Castle
+  to 1.87.
+- Harden pnpm supply-chain settings: block exotic subdependencies, require a
+  seven-day minimum release age, and reject trust downgrades.
+
 ## Chat API – 0.1.0 (2026-04-24)
 
 Created initial Yggdrasil Chat API.

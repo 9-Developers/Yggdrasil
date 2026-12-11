@@ -33,6 +33,7 @@ configurations.configureEach {
     resolutionStrategy.force(
         "com.fasterxml.jackson.core:jackson-core:${libs.findVersion("jackson-legacy").get().requiredVersion}",
         "com.fasterxml.jackson.core:jackson-databind:${libs.findVersion("jackson-legacy").get().requiredVersion}",
+        "com.google.guava:guava:${libs.findVersion("guava").get().requiredVersion}",
         "org.apache.commons:commons-lang3:${libs.findVersion("commons-lang").get().requiredVersion}",
         "org.apache.logging.log4j:log4j-api:${libs.findVersion("log4j").get().requiredVersion}",
         "org.codehaus.plexus:plexus-utils:${libs.findVersion("plexus-utils").get().requiredVersion}",
