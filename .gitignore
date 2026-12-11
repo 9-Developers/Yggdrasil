@@ -12,6 +12,7 @@
 # Build
 /build
 *.tsbuildinfo
+run/
 
 # Database
 test.db
