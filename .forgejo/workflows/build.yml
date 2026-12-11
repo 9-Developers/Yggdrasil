@@ -23,7 +23,7 @@ jobs:
 
   web:
     name: Web
-    runs-on: node-24/freebsd/amd64
+    runs-on: node-26/trixie/amd64
     timeout-minutes: 20
     steps:
       - name: Check out repository
